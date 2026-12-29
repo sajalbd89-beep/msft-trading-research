@@ -1,0 +1,19 @@
+strategy,period,final_value,yearly_return_%,largest_fall_%
+Buy and hold,all,5984.0,21.53,-37.6
+Buy and hold,first half,4319.0,41.78,-28.2
+Buy and hold,second half,1386.0,6.76,-37.4
+Follow last day,all,516.0,-6.96,-63.0
+Follow last day,first half,629.0,-10.48,-53.4
+Follow last day,second half,820.0,-3.9,-35.5
+Follow 5-day trend,all,1378.0,3.55,-33.5
+Follow 5-day trend,first half,1640.0,12.53,-23.6
+Follow 5-day trend,second half,840.0,-3.44,-31.7
+Follow 20-day trend,all,1493.0,4.46,-33.1
+Follow 20-day trend,first half,1564.0,11.26,-23.4
+Follow 20-day trend,second half,955.0,-0.93,-29.4
+Above 50-day average,all,1578.0,5.1,-35.3
+Above 50-day average,first half,1185.0,4.14,-35.3
+Above 50-day average,second half,1331.0,5.9,-26.7
+Above 200-day average,all,2896.0,12.29,-40.5
+Above 200-day average,first half,2883.0,28.75,-40.5
+Above 200-day average,second half,1004.0,0.09,-30.0

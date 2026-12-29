@@ -1,0 +1,10 @@
+test,asset,length,rule,payout_pct,wins,losses,result_usd
+1,Microsoft (OTC),30 seconds,Follow last 30 seconds,76,4,3,0.40
+2,Microsoft (OTC),30 seconds,Follow last 30 seconds,71,2,3,-15.80
+3,Microsoft (OTC),1 minute,Follow last minute,71,4,1,18.40
+4,Microsoft (OTC),1 minute,Follow last minute,71,3,2,1.30
+5,Microsoft (OTC),1 minute,Follow last minute,71,3,2,1.30
+6,Microsoft (OTC),1 minute,Follow last minute,71,1,4,-32.90
+7,Microsoft (OTC),1 minute,Follow last minute,71,13,15,-57.70
+8,Microsoft (OTC),1 minute,Follow when 1- and 3-minute trends agree,71,3,7,-48.70
+9,EUR/USD,1 minute,Follow last minute,86,5,5,-7.00

@@ -1,0 +1,8 @@
+rule,bets,win_%,ci_low_%,ci_high_%,result_per_$10_at_76%,result_per_$10_at_86%
+Always up,2501,53.62,51.66,55.57,-0.56,-0.03
+Opposite of last day,2490,51.85,49.88,53.81,-0.87,-0.36
+Follow last day,2490,48.15,46.19,50.12,-1.53,-1.04
+Follow 5-day trend,2496,49.84,47.88,51.8,-1.23,-0.73
+Follow 20-day trend,2481,49.82,47.85,51.78,-1.23,-0.73
+Above 50-day average,2454,50.29,48.31,52.26,-1.15,-0.65
+Above 200-day average,2306,53.34,51.3,55.37,-0.61,-0.08
